@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Avinash M R – Portfolio</title>
+<meta name="description" content="Portfolio of Avinash M R, an Information Technology graduate aspiring to work in Data Science and Machine Learning.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fafaf7;--fg:#1d1d1b;--mut:#62625c;--card:#fff;--line:#e4e4dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root{--bg:#15161a;--fg:#ececea;--mut:#a0a09a;--card:#1d1f25;--line:#2d3039;--acc:#7fa2ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 20px 60px}
+h1{font-size:2.2rem;margin:0 0 4px}
+h2{font-size:1.1rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:44px 0 14px}
+.role{color:var(--acc);font-weight:600;margin:0 0 12px}
+a{color:var(--acc)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{padding:9px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;background:var(--card);color:var(--fg);font-weight:500}
+.btn.p{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.card h3{margin:0 0 4px;font-size:1.05rem}
+.tag{font-size:.82rem;color:var(--mut);margin:0 0 8px}
+.card p{margin:6px 0}
+.card ul{margin:8px 0 6px;padding-left:20px}
+.card li{margin:3px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 12px;font-size:.92rem}
+.chip.s{font-size:.8rem;padding:3px 9px;color:var(--mut)}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+footer{margin-top:48px;color:var(--mut);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Avinash M R</h1>
+<p class="role">Aspiring Data Scientist · Machine Learning Enthusiast</p>
+<p>Information Technology graduate from Velammal College of Engineering and Technology, Madurai. I build end-to-end data projects, from cleaning and analysis to model building, and I'm looking for an entry-level role in Data Science and Machine Learning.</p>
+<div class="links">
+<a class="btn p" href="https://github.com/IT-Avinash">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/avinash-m-r-43a698326">LinkedIn</a>
+<a class="btn" href="Avinash_M_R_Resume.pdf">Download resume</a>
+<a class="btn" href="mailto:mravinash2005@gmail.com">Email me</a>
+<a class="btn" href="tel:6383859384">6383859384</a>
+</div>
+
+<h2>Projects</h2>
+
+<div class="card"><h3>Fraud Transaction Detection</h3>
+<ul>
+<li>Handled severe class imbalance (~0.17% fraud) with SMOTE applied only inside cross-validation folds to avoid data leakage.</li>
+<li>Compared Logistic Regression, Decision Tree, KNN and Random Forest on Recall, Precision, F1 and PR-AUC; deployed the best model as a Flask API.</li>
+</ul>
+<div class="stack"><span class="chip s">Python</span><span class="chip s">scikit-learn</span><span class="chip s">imbalanced-learn</span><span class="chip s">Flask</span></div>
+<p><a href="https://github.com/IT-Avinash/Fraud-transaction-">View on GitHub</a></p></div>
+
+<div class="card"><h3>Travel Insurance Purchase Prediction</h3>
+<ul>
+<li>Cleaned data (median/mode imputation, IQR outlier capping) and engineered features such as income per family member and a travel score.</li>
+<li>Compared four classifiers, tuned the best with GridSearchCV and identified the key drivers of purchase through feature importance.</li>
+</ul>
+<div class="stack"><span class="chip s">Python</span><span class="chip s">pandas</span><span class="chip s">scikit-learn</span><span class="chip s">Seaborn</span></div>
+<p><a href="https://github.com/IT-Avinash/travel-insurance">View on GitHub</a></p></div>
+
+<div class="card"><h3>RFM and Cohort Analysis</h3>
+<ul>
+<li>Cleaned retail transactions and scored customers 1–5 on recency, frequency and monetary value, grouping them into segments (Champions, Loyal, At Risk, Hibernating).</li>
+<li>Built monthly cohort retention tables and heatmaps to measure customer retention.</li>
+</ul>
+<div class="stack"><span class="chip s">Python</span><span class="chip s">pandas</span><span class="chip s">Matplotlib</span><span class="chip s">Seaborn</span></div>
+<p><a href="https://github.com/IT-Avinash/RFM-analysis-">View on GitHub</a></p></div>
+
+<div class="card"><h3>Uber Ride Analysis</h3>
+<ul>
+<li>Cleaned Uber fare data and engineered features (haversine trip distance, hour, weekday, month) to chart demand patterns.</li>
+<li>Compared Linear Regression, Random Forest and Gradient Boosting for fare prediction and ride-demand forecasting.</li>
+</ul>
+<div class="stack"><span class="chip s">Python</span><span class="chip s">pandas</span><span class="chip s">scikit-learn</span><span class="chip s">Seaborn</span></div>
+<p><a href="https://github.com/IT-Avinash/uber-ride-analysis">View on GitHub</a></p></div>
+
+<div class="card"><h3>IPL Match Prediction Pipeline</h3>
+<ul>
+<li>End-to-end pipeline on simulated IPL-schema data: cleaning, leak-free features (Elo rating, recent form) and win prediction with Logistic Regression, Random Forest and Gradient Boosting, plus tests for data leakage.</li>
+<li>Includes team, player and umpire analytics. The code is written to run unchanged on the public Kaggle IPL dataset.</li>
+</ul>
+<div class="stack"><span class="chip s">Python</span><span class="chip s">pandas</span><span class="chip s">scikit-learn</span><span class="chip s">Plotly</span><span class="chip s">pytest</span></div>
+<p><a href="https://github.com/IT-Avinash/IPL_Project_3">View on GitHub</a></p></div>
+
+<div class="card"><h3>Expense Sharing System</h3>
+<ul>
+<li>Splits group expenses and tracks balances; a greedy creditor-debtor algorithm computes the settlement transfers.</li>
+<li>Validates inputs (duplicate names, unknown payers, invalid amounts) and checks that all balances sum to zero.</li>
+</ul>
+<div class="stack"><span class="chip s">Python</span></div>
+<p><a href="https://github.com/IT-Avinash/expense-sharing-system">View on GitHub</a></p></div>
+
+<h2>Experience</h2>
+<div class="card">
+<h3>Android Development Intern · NSIC, Chennai</h3>
+<p class="tag">Short internship</p>
+<p>Built Android application features and learned the mobile app development workflow.</p>
+</div>
+
+<h2>Publication</h2>
+<div class="card">
+<h3>IEEE Research Publication</h3>
+<p>Research paper published with IEEE.</p>
+</div>
+
+<h2>Skills</h2>
+<div class="chips">
+<span class="chip">Python</span><span class="chip">SQL</span><span class="chip">pandas</span><span class="chip">NumPy</span><span class="chip">scikit-learn</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span><span class="chip">Plotly</span><span class="chip">Flask</span><span class="chip">Git &amp; GitHub</span><span class="chip">Jupyter</span><span class="chip">Android Basics</span>
+</div>
+
+<h2>Education &amp; Certification</h2>
+<div class="card">
+<h3>B.Tech, Information Technology</h3>
+<p class="tag">Velammal College of Engineering and Technology, Madurai · CGPA 7.15</p>
+</div>
+<div class="card">
+<h3>Data Science Course · GUVI (HCL)</h3>
+<p class="tag">Completed · <a href="https://www.guvi.in/share-certificate/vU9n6o7u06s9a57j11">view certificate</a> · issued 6 December 2026</p>
+</div>
+
+<h2>Soft Skills</h2>
+<div class="chips">
+<span class="chip">Team Work</span><span class="chip">Leadership</span><span class="chip">Adaptability</span><span class="chip">Problem-Solving</span><span class="chip">Communication</span><span class="chip">Willing to work night shifts</span>
+</div>
+
+<h2>Interests &amp; Languages</h2>
+<div class="chips">
+<span class="chip">Forex market analysis</span><span class="chip">Trading journals with Python &amp; Excel</span><span class="chip">Tamil</span><span class="chip">English</span><span class="chip">Hindi (Beginner)</span>
+</div>
+
+<footer>
+<a href="https://github.com/IT-Avinash">github.com/IT-Avinash</a> · mravinash2005@gmail.com
+</footer>
+</main>
+</body>
+</html>
